@@ -131,6 +131,12 @@
       "title": "Demystifying Data Engineering: A Conceptual Roadmap",
       "category": "Tutorials",
       "url": "https://www.udemy.com/course/data-engineering-101-the-beginners-guide"
+    },
+    {
+      "url_hash": "e0642f024876e1ad",
+      "title": "Managing Technical Debt: A Guide to Software Lifecycle Planning",
+      "category": "Coding",
+      "url": "https://envidor.io/en/versions"
     }
   ]
 }
