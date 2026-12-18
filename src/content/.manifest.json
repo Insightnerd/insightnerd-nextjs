@@ -131,6 +131,18 @@
       "title": "Demystifying Data Engineering: A Conceptual Roadmap",
       "category": "Tutorials",
       "url": "https://www.udemy.com/course/data-engineering-101-the-beginners-guide"
+    },
+    {
+      "url_hash": "d10f9bec3fe966a0",
+      "title": "Architecting Data Privacy: Implementing PII Masking in AI Workflows",
+      "category": "Data Analytics",
+      "url": "https://www.egroupai.com/en/products/ai-sandbox/faq/access.pii_masking"
+    },
+    {
+      "url_hash": "949f132383739818",
+      "title": "Mastering SQLite with Python: A Practitioner's Guide",
+      "category": "Tutorials",
+      "url": "https://blog.sqlite.ai/tutorial-sqlite3-sqlite-python"
     }
   ]
 }
