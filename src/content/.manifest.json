@@ -131,6 +131,12 @@
       "title": "Demystifying Data Engineering: A Conceptual Roadmap",
       "category": "Tutorials",
       "url": "https://www.udemy.com/course/data-engineering-101-the-beginners-guide"
+    },
+    {
+      "url_hash": "2224ff0639e713f1",
+      "title": "Building a Modern Observability Stack: Beyond Basic Monitoring",
+      "category": "Data Analytics",
+      "url": "https://openobserve.ai/blog/top-10-open-source-observability-tools#:~:text=tool%20in%202026%3F-,OpenObserve%20is%20the%20best%20open%20source%20observability%20tool%20in%202026,full%20retention%20affordable%20at%20scale."
     }
   ]
 }
