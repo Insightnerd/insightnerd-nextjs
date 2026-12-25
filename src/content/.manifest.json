@@ -131,6 +131,18 @@
       "title": "Demystifying Data Engineering: A Conceptual Roadmap",
       "category": "Tutorials",
       "url": "https://www.udemy.com/course/data-engineering-101-the-beginners-guide"
+    },
+    {
+      "url_hash": "3c4c64e033b732be",
+      "title": "Managing the Telemetry Explosion: Building Scalable Data Pipelines",
+      "category": "Data Analytics",
+      "url": "https://www.dynatrace.com/news/blog/get-your-ever-growing-telemetry-under-control-with-the-dynatrace-intelligent-telemetry-pipeline"
+    },
+    {
+      "url_hash": "c9bfc64e28882449",
+      "title": "Navigating the US Data Analyst Job Market: Trends and Evolution",
+      "category": "Career",
+      "url": "https://www.welcometothejungle.com/en/pages/jobs-data-analyst-us"
     }
   ]
 }
